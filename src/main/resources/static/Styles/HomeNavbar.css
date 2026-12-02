@@ -1,0 +1,105 @@
+@charset "UTF-8";
+nav {
+      width: 100%;
+      height: 70px;
+      background: #a07ad39c;
+      display: flex;
+      position: sticky;
+      justify-content: center;
+      align-items: center;
+      padding: 0 30px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.506);
+    }
+
+    .nav-div{
+      width: 80%;
+      display: flex;
+      background: #00000000;
+      justify-content: space-between;
+      align-items: center;
+    }
+     .logo img {
+      max-width: 100%;
+      height: 90px;
+      border-radius: 0px 25px 25px 0px;
+    }
+
+    /* Search bar */
+    .search-bar {
+      flex: 2;
+      display: flex;
+      justify-content: center;
+    }
+
+    .search-bar input {
+      width: 60%;
+      max-width: 400px;
+      padding: 8px 12px;
+      border-radius: 20px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+
+.search-bar input:hover{
+  border: 1px solid #280d49;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+  color: #280d49;
+}
+
+    /* Nav links */
+    .nav-links {
+      flex: 1;
+      display: flex;
+      justify-content: flex-end;
+      list-style: none;
+      gap: 20px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: #3b146d;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .nav-links li a:hover {
+      color: #280d49;
+    }
+
+    /* Mobile Menu */
+    .menu-toggle {
+      display: none;
+      font-size: 24px;
+      color: #3b146d;
+      cursor: pointer;
+    }
+
+    @media (max-width: 500px) {
+      .search-bar {
+        display: none; /* Hide search bar on smaller screens */
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #a07ad39c;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+    }

@@ -1,0 +1,150 @@
+@charset "UTF-8";
+/* RESET */
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* BODY BACKGROUND */
+body {
+  background: linear-gradient(135deg, #ffffff, #e8dbf1);
+  color: white;
+}
+
+
+
+/* HERO SECTION */
+.hero {
+  background: url("../assets/StudentDashboardWelcome.jpg") center/cover no-repeat;
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #fff;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+/* MAIN CONTAINER */
+.appointments-container {
+  width: 85%;
+  margin: 60px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.borderLine{
+  display: flex;
+  justify-self: center;
+  height: 0.5px;
+  border-bottom: 2px solid #6321b6;
+  border-radius: 50% / 25%;
+}
+/* SECTIONS */
+.appointment-section {
+  background: rgba(255,255,255,0.15);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.appointment-section h2 {
+  text-align: center;
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: rgb(0, 0, 0);
+}
+
+th, td {
+  padding: 12px 10px;
+  text-align: left;
+  color: #000000;
+}
+
+th {
+  background: rgba(255,255,255,0.2);
+}
+
+tr:nth-child(even) {
+  background: rgba(255,255,255,0.1);
+}
+
+.tag.scheduled {
+  background: #4b0082;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+/* BUTTONS */
+.schedule-btn, .confirm-btn {
+  background: #b190db;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.schedule-btn:hover, .confirm-btn:hover {
+  background: #a67ed3;
+}
+
+/* MODAL */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-card {
+  background: white;
+  color: #333;
+  padding: 25px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+}
+
+.modal-card h3 {
+  color: #4b0082;
+  margin-bottom: 15px;
+}
+

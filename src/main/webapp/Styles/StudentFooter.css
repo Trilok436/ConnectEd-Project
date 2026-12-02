@@ -1,0 +1,93 @@
+/* FOOTER SECTION */
+.footer {
+  background: linear-gradient(135deg, #b190db, #4b0082);
+  color: white;
+  padding: 60px 10% 20px 10%;
+  position: relative;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+/* About Section */
+.footer-about h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.footer-about p {
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Links Section */
+.footer-links h3,
+.footer-contact h3 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links li {
+  margin: 8px 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+  color: #f1f1f1;
+}
+
+/* Contact Section */
+.footer-contact p {
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.social-icons {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+
+.social-icons footer-links i{
+	gap: 5px;
+}
+
+.social-icons a:hover {
+	transform: translateY(-3px);
+	background: #b190db;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  padding-top: 15px;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Responsive Footer */
+@media(max-width: 768px) {
+  .footer {
+    text-align: center;
+  }
+
+  .social-icons a img {
+    margin: 6px;
+  }
+}

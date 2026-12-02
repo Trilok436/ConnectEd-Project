@@ -1,0 +1,165 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f4f9; 
+    line-height: 1.6;
+}
+
+/* PROFILE CONTAINER & CARD */
+.profile-container {
+    padding: 40px 10%;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-Bar {
+    width: 100%;
+    max-width: 1000px; /* Increased max-width for teacher info */
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden; 
+}
+
+/* PROFILE BANNER */
+.profile-banner {
+    background: linear-gradient(90deg, #4b0082, #b190db);
+    color: white;
+    padding: 30px 40px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.profile-image-wrapper {
+    border: 5px solid rgba(255, 255, 255, 0.5); 
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    flex-shrink: 0; 
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+#profileImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-info {
+    flex-grow: 1;
+}
+
+#teacherName { /* Changed from studentName */
+    font-size: 2.5rem; 
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.role-title {
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+/* CONTACT ROW */
+.contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 30px; 
+    font-size: 0.95rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+}
+
+.contact-item i {
+    margin-right: 8px;
+    font-size: 1.1rem;
+    color: #f1f1f1; 
+}
+
+/* DETAILS SECTION */
+.details-section {
+    padding: 30px 40px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px 30px;
+}
+
+.info-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee; 
+}
+
+.info-item span:first-child {
+    font-weight: 600;
+    color: #4b0082; 
+    display: inline-block;
+    min-width: 120px; /* Adjusted width for longer labels */
+}
+
+.info-item span:last-child {
+    font-weight: 400;
+    color: #333;
+}
+
+/* NEW: Objective Section */
+.objective-section {
+    padding-top: 30px;
+    border-top: 1px solid #eee;
+    margin-top: 30px;
+}
+
+.objective-section h3 {
+    font-weight: 600;
+    color: #4b0082;
+    margin-bottom: 10px;
+}
+
+.objective-section p {
+    color: #333;
+    line-height: 1.7;
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .profile-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .profile-image-wrapper {
+        margin-bottom: 15px;
+    }
+    
+    .contact-row {
+        justify-content: center;
+    }
+
+    #teacherName {
+        font-size: 2rem;
+    }
+
+    .details-section {
+        padding: 20px;
+    }
+}

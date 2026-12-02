@@ -1,0 +1,156 @@
+@charset "UTF-8";
+
+.container{
+	display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* --- 1. General Card Structure --- */
+.teacher-card {
+  /* Box model for the whole card */
+  width: 900px; /* A good width to hold all the info */
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Horizontal Rule for separation */
+.teacher-card hr {
+  border: 0;
+  height: 1px;
+  background-color: #f0f0f0;
+  margin: 15px 0;
+}
+
+/* --- 2. Header and Photo Section --- */
+.card-header-section {
+  display: flex; /* Aligns photo and info side-by-side */
+  align-items: center;
+  gap: 20px;
+}
+
+.teacher-photo {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%; /* Makes the image circular */
+  border: 3px solid #4a90e2; /* Accent border */
+}
+
+.primary-info {
+  flex-grow: 1;
+}
+
+.teacher-name {
+  margin: 0 0 5px 0;
+  font-size: 1.5em;
+  color: #333;
+}
+
+.teacher-id {
+  margin: 0 0 10px 0;
+  font-size: 0.85em;
+  color: #777;
+}
+
+.key-stat {
+  margin: 0;
+  font-size: 0.9em;
+  color: #4b0082; /* Highlight color for experience */
+}
+
+/* --- 3. Body Details Section --- */
+.objective-text {
+  font-size: 0.9em;
+  line-height: 1.4;
+  color: #4b0082;
+  margin-bottom: 20px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns for details */
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+}
+
+.details-grid p {
+  margin: 0;
+  font-size: 0.9em;
+  line-height: 1.2;
+}
+
+.details-grid strong {
+  color: #333;
+}
+
+/* --- 4. Contact Section --- */
+.contact-section h4 {
+  margin: 0 0 10px 0;
+  font-size: 1.1em;
+  color: #4b0082;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 5px;
+}
+
+.contact-section p {
+  margin: 5px 0;
+  font-size: 0.9em;
+  color: #555;
+}
+
+/* --- 5. Footer and Button --- */
+.card-footer-action {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.appointment-button {
+  background-color: #b190db; /* Primary action color */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%; /* Makes the button full width */
+}
+
+.appointment-button:hover {
+  background-color: #4b0082;
+}
+/* Appointment Alert Box */
+.alert-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.alert-box textarea {
+  width: 100%;
+  height: 80px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin-bottom: 10px;
+  resize: none;
+}
+
+.alert-box button {
+  background: #4b0082;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}

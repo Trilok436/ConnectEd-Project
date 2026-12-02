@@ -1,0 +1,173 @@
+@charset "UTF-8";
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    color: #333;
+}
+
+/* --- Hero Section --- */
+
+.features-hero {
+    background: linear-gradient(135deg, #a07ad39c, #8e44ad);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.features-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.features-hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* --- Main Container --- */
+.features-container {
+    max-width: 1200px;
+    margin: -50px auto 50px;
+    padding: 0 20px;
+    position: relative;
+    z-index: 2;
+}
+
+/* --- Feature Grid --- */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* --- Feature Cards --- */
+.feature-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 5px solid transparent;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* Specific border colors for roles */
+.card-student { border-color: #3498db; } /* Blue */
+.card-teacher { border-color: #9b59b6; } /* Purple */
+.card-admin { border-color: #e74c3c; }   /* Red */
+
+/* Icons */
+.icon-wrapper {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    font-size: 2rem;
+}
+
+.card-student .icon-wrapper { background: #ebf5fb; color: #3498db; }
+.card-teacher .icon-wrapper { background: #f4ecf7; color: #9b59b6; }
+.card-admin .icon-wrapper { background: #fdedec; color: #e74c3c; }
+
+.feature-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.feature-card p {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Lists inside cards */
+.feature-list {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.feature-list li {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+}
+
+.feature-list li i {
+    margin-right: 10px;
+}
+
+.card-student .feature-list i { color: #3498db; }
+.card-teacher .feature-list i { color: #9b59b6; }
+.card-admin .feature-list i { color: #e74c3c; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .features-hero h1 { font-size: 2.2rem; }
+    .features-container { margin-top: 30px; }
+}
+/* Footer */
+footer {
+  background: #1e1e2f;
+  color: #fff;
+  padding: 40px 20px 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer-col h3, .footer-col h4 {
+  margin-bottom: 15px;
+  color: #a17ad3;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #bbb;
+}

@@ -1,0 +1,102 @@
+@charset "UTF-8";
+/* General Body Styling */
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("../assets/RegisBg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Glass Effect Container */
+.login-container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(60px);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  width: 380px;
+  padding: 40px 35px;
+  text-align: center;
+}
+
+/* Title */
+.login-container h1 {
+  color: #4b0082;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Input Fields */
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.85);
+  transition: 0.3s;
+}
+
+.login-container input:focus {
+  border-color: #b190db;
+  box-shadow: 0 0 8px rgba(177, 144, 219, 0.6);
+  outline: none;
+}
+
+/* Buttons */
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background: #b190db;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.login-container button:hover {
+  background: #a276d4;
+}
+
+/* Step Divider (Optional) */
+.login-container hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  margin: 20px 0;
+}
+
+/* Messages */
+#msg, #error {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+#msg {
+  color: green;
+}
+
+#error {
+  color: red;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 450px) {
+  .login-container {
+    width: 90%;
+    padding: 30px 20px;
+  }
+  .login-container h1 {
+    font-size: 1.5rem;
+  }
+}

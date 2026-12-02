@@ -1,0 +1,109 @@
+@charset "UTF-8";
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("../assets/RegisBg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.reset-container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(70px);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  width: 360px;
+  padding: 40px;
+  text-align: center;
+}
+
+/* Heading */
+.reset-container h1 {
+  color: #4b0082;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+.reset-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.85);
+  transition: 0.3s;
+}
+
+.reset-container input:focus {
+  border-color: #b190db;
+  box-shadow: 0 0 8px rgba(177, 144, 219, 0.6);
+  outline: none;
+}
+
+/* Button */
+.reset-container button {
+  width: 100%;
+  padding: 12px;
+  background: #b190db;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.reset-container button:hover {
+  background: #a276d4;
+}
+
+/* Links */
+.reset-container a {
+  color: #4b0082;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.reset-container a:hover {
+  text-decoration: underline;
+}
+
+/* Strength Message */
+#strengthMessage {
+  font-size: 0.9rem;
+  margin-top: 5px;
+  text-align: left;
+  color: #333;
+}
+
+/* Messages */
+.msg {
+  font-size: 0.9rem;
+  margin-top: 15px;
+}
+
+.msg.success {
+  color: green;
+}
+
+.msg.error {
+  color: red;
+}
+
+/* Responsive */
+@media (max-width: 450px) {
+  .reset-container {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}

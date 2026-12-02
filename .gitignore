@@ -1,0 +1,15 @@
+# Environment & Secrets
+.env
+.env.local
+*.json
+!package.json
+
+# Build & IDE
+target/
+build/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.DS_Store
