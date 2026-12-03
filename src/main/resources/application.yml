@@ -82,4 +82,4 @@ app:
     project-id: ${GCP_PROJECT_ID:connected-503719}
     topic-id: ${PUBSUB_TOPIC_ID:Connected}
     subscription-id: ${PUBSUB_SUBSCRIPTION_ID:Connect}
-    user-email: ${PUBSUB_USER_EMAIL:mahawar20031203@gmail.com}
+    user-email: ${PUBSUB_USER_EMAIL:}

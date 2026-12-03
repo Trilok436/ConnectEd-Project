@@ -73,7 +73,7 @@ public class MeetPubSubService {
             String subscriptionId) {
         this(attendanceRepository, appointmentRepository, userRepository, googleAuthService,
                 workspaceEventsService, objectMapper, pubsubEnabled, projectId, subscriptionId,
-                "mahawar20031203@gmail.com");
+                "");
     }
 
     @Autowired
@@ -87,7 +87,7 @@ public class MeetPubSubService {
             @Value("${app.pubsub.enabled:false}") boolean pubsubEnabled,
             @Value("${app.pubsub.project-id:connected-503719}") String projectId,
             @Value("${app.pubsub.subscription-id:Connect}") String subscriptionId,
-            @Value("${app.pubsub.user-email:mahawar20031203@gmail.com}") String pubsubUserEmail) {
+            @Value("${app.pubsub.user-email:}") String pubsubUserEmail) {
         this.attendanceRepository = attendanceRepository;
         this.appointmentRepository = appointmentRepository;
         this.userRepository = userRepository;

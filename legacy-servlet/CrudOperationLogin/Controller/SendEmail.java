@@ -24,8 +24,12 @@ public class SendEmail extends HttpServlet {
 	private static final long serialVersionUID = 1L;
 	public static void Send(String to, String subject, String msg) {
 	
-		final String from = "mahawar20031203@gmail.com";
-		final String password ="emqa fbno ruyb jjls";
+		final String from = System.getenv("MAIL_USERNAME");
+		final String password = System.getenv("MAIL_PASSWORD");
+		if (from == null || from.isBlank() || password == null || password.isBlank()) {
+			System.err.println("MAIL_USERNAME / MAIL_PASSWORD not set in environment; skipping email.");
+			return;
+		}
 		
 		Properties props = new Properties();
 		props.put("mail.smtp.host", "smtp.gmail.com");

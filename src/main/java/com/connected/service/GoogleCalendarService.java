@@ -56,7 +56,7 @@ public class GoogleCalendarService {
             WorkspaceEventsService workspaceEventsService,
             String calendarId,
             String timezone) {
-        this(googleAuthService, workspaceEventsService, null, calendarId, timezone, "mahawar20031203@gmail.com");
+        this(googleAuthService, workspaceEventsService, null, calendarId, timezone, "");
     }
 
     @Autowired
@@ -66,7 +66,7 @@ public class GoogleCalendarService {
             AppUserRepository userRepository,
             @Value("${app.google.calendar-id:primary}") String calendarId,
             @Value("${app.google.timezone:Asia/Kolkata}") String timezone,
-            @Value("${app.pubsub.user-email:mahawar20031203@gmail.com}") String pubsubUserEmail) {
+            @Value("${app.pubsub.user-email:}") String pubsubUserEmail) {
         this.googleAuthService = googleAuthService;
         this.workspaceEventsService = workspaceEventsService;
         this.userRepository = userRepository;
